@@ -84,9 +84,11 @@ nav:
       - Migration map: lineage/migration-map.md
       - Canonical IR Specification (Draft): design/plsql-lineage-architecture-docs/02-canonical-ir-spec.md
       - XIR Foundation:
+          - XIR 1 Specification (Draft): xir-starter-kit/spec/XIR-1-Specification.md
+          - XIR Events 1 Specification (Draft): xir-starter-kit/spec/XIR-Events-1-Specification.md
           - Starter Kit: xir-starter-kit/README.md
-          - XIR Quick Reference: xir-starter-kit/spec/XIR-QUICK-REFERENCE.md
-          - XIR Language Definition: xir-starter-kit/spec/XIR-LANGUAGE.md
+          - XIR 0 Quick Reference: xir-starter-kit/spec/XIR-QUICK-REFERENCE.md
+          - XIR 0 Language Definition: xir-starter-kit/spec/XIR-LANGUAGE.md
           - XIR Implementation Spec: XIR-Implementation-Spec.md
           - XIR Structural Model: XIR_Structural_Model_Paper.md
           - ANTLR G4 to AST Classes: ANTLR_G4_to_AST_Classes_Spec.md

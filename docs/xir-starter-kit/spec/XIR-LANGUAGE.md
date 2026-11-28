@@ -1,5 +1,10 @@
 # XIR Language Definition
 
+!!! note "Earlier syntax"
+    This reference describes XIR 0. For the draft XIR 1 syntax and semantics,
+    see the [XIR 1 specification](XIR-1-Specification.md); for its streaming
+    event model, see [XIR Events 1](XIR-Events-1-Specification.md).
+
 Status: concise working definition derived from the established XIR notation. Keep the implementation specification authoritative where it defines additional lexical or processing rules.
 
 ## 1. Purpose

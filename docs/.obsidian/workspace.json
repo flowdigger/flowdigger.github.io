@@ -1,0 +1,224 @@
+{
+  "main": {
+    "id": "8cca265e6fd34cb3",
+    "type": "split",
+    "children": [
+      {
+        "id": "4d985dfe76c4ce96",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b60acf64231ad580",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "XIR-GOV-Evidence-Oriented-Enterprise-Knowledge-Graph-Federation.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "XIR-GOV-Evidence-Oriented-Enterprise-Knowledge-Graph-Federation"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "0130a1135ba6151a",
+    "type": "split",
+    "children": [
+      {
+        "id": "f1417ca2078c0518",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b00f24982571d708",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "19d9d97bf60021fd",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "automated",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "a29c6ccc04bb093d",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 625.52734375
+  },
+  "right": {
+    "id": "22d88d5d039538d8",
+    "type": "split",
+    "children": [
+      {
+        "id": "98e98c1d255a4ad1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b99ab6d50df29c1a",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "XIR-GOV-Evidence-Oriented-Enterprise-Knowledge-Graph-Federation.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "1f857f070106b796",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "XIR-GOV-Evidence-Oriented-Enterprise-Knowledge-Graph-Federation.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "95106ca448b25d66",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "0912b795b532c3a6",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "f4ef64fd5b24cf02",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "XIR-GOV-Evidence-Oriented-Enterprise-Knowledge-Graph-Federation.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "b00f24982571d708",
+  "lastOpenFiles": [
+    "xir-starter-kit/spec/XIR-Events-1-Specification.md",
+    "xir-starter-kit/spec/XIR-1-Specification.md",
+    "learn/system-knowledge/transformation.md",
+    "learn/system-knowledge/technical-evidence.md",
+    "learn/system-knowledge/stitch.md",
+    "learn/system-knowledge/reproducibility.md",
+    "learn/system-knowledge/provenance.md",
+    "learn/system-knowledge/projections.md",
+    "learn/system-knowledge/merge.md",
+    "learn/system-knowledge/knowledge-reconstruction.md",
+    "learn/system-knowledge/index.md",
+    "learn/system-knowledge/common-representation.md",
+    "learn/system-knowledge",
+    "learn",
+    "community/index.md",
+    "community",
+    "adr/template.md",
+    "adr/reconstruction-report.md",
+    "adr/index.md",
+    "adr/history.md",
+    "adr/0013-saxon-he-baseline.md",
+    "adr/0012-separate-canonical-knowledge-from-projections.md",
+    "adr/0011-preserve-provenance.md",
+    "adr/0010-architecture-models-as-evidence.md",
+    "adr/0009-replaceable-source-adapters.md",
+    "adr/0008-derive-from-evidence-without-inference.md",
+    "adr/0007-explicit-pipeline-phases.md",
+    "adr/0006-knowledge-reconstruction-as-build.md",
+    "adr/0005-validate-at-transformation-boundaries.md",
+    "adr"
+  ]
+}

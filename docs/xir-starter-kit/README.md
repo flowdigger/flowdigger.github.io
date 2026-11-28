@@ -1,5 +1,12 @@
 # XIR Starter Kit
 
+!!! note "XIR 1 drafts"
+    The [XIR 1 specification](spec/XIR-1-Specification.md) defines the new
+    syntax and semantics; [XIR Events 1](spec/XIR-Events-1-Specification.md)
+    defines its streaming event model. Both are drafts. The starter kit below
+    describes earlier XIR 0 syntax, including the document wrapper and
+    attribute maps; its examples are not canonical XIR 1.
+
 XIR (eXtensible Intermediate Representation) is a compact representation syntax based on XDM concepts and S-expression form.
 
 This package provides one canonical entry point for people and agents. Copy the complete directory into a repository, SharePoint library, or knowledge collection. Keep the specification canonical. Link to it instead of duplicating it.
