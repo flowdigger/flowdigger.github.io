@@ -1,35 +1,31 @@
 # XIR Starter Kit
 
-!!! note "XIR 1 drafts"
-    The [XIR 1 specification](spec/XIR-1-Specification.md) defines the new
-    syntax and semantics; [XIR Events 1](spec/XIR-Events-1-Specification.md)
-    defines its streaming event model. Both are drafts. The starter kit below
-    describes earlier XIR 0 syntax, including the document wrapper and
-    attribute maps; its examples are not canonical XIR 1.
+!!! note "Recommended syntax: XIR 1"
+    Use [XIR 1](spec/XIR-1-Specification.md) for new documents and
+    implementations. Its specification and [XIR Events 1](spec/XIR-Events-1-Specification.md)
+    are drafts. XIR 0 is legacy syntax slated for obsolescence; the XIR 0
+    quick reference, language definition, and any XIR 0 examples are retained
+    only for interpreting or migrating legacy material.
 
-XIR (eXtensible Intermediate Representation) is a compact representation syntax based on XDM concepts and S-expression form.
+XIR (eXtensible Intermediate Representation) is a compact, deterministic serialization for heterogeneous structured information.
 
 This package provides one canonical entry point for people and agents. Copy the complete directory into a repository, SharePoint library, or knowledge collection. Keep the specification canonical. Link to it instead of duplicating it.
 
 ## Start here
 
-1. Read [spec/XIR-QUICK-REFERENCE.md](spec/XIR-QUICK-REFERENCE.md).
-2. Read [spec/XIR-LANGUAGE.md](spec/XIR-LANGUAGE.md).
-3. Inspect `examples/`.
-4. Provide coding-agent guidance that matches your repository policy.
-5. Provide skill metadata when your agent runtime supports it.
+1. Read the [XIR 1 specification](spec/XIR-1-Specification.md).
+2. Read [XIR Events 1](spec/XIR-Events-1-Specification.md) when working with streaming.
+3. Use the [XIR 0 quick reference](spec/XIR-QUICK-REFERENCE.md) and [XIR 0 language definition](spec/XIR-LANGUAGE.md) only to interpret or migrate legacy syntax.
+4. Check that examples identify their syntax version; prefer XIR 1 for new examples.
+5. Provide coding-agent guidance that matches your repository policy and skill metadata when supported.
 
 ## Core notation
 
 ```xir
-(.
-  {xmlns "urn:example"}
-
-  (customer
-    {id "123"}
-    (name "Jurgen")
-    ["architect" "developer"]
-  )
+(?xir version=1)
+(customer id=123
+  (name Jurgen)
+  (roles [architect developer]))
 )
 ```
 
@@ -39,10 +35,11 @@ XIR is a representation foundation. Observation, lineage, governance, architectu
 
 ## Canonical-files rule
 
-- [spec/XIR-LANGUAGE.md](spec/XIR-LANGUAGE.md) defines the language.
-- [spec/XIR-QUICK-REFERENCE.md](spec/XIR-QUICK-REFERENCE.md) is the concise teaching aid.
-- `examples/` contains normative teaching examples unless an example says that it is illustrative.
-- Other locations should link to these files instead of copying their content.
+- [spec/XIR-1-Specification.md](spec/XIR-1-Specification.md) defines preferred XIR 1 syntax.
+- [spec/XIR-Events-1-Specification.md](spec/XIR-Events-1-Specification.md) defines its streaming event model.
+- [spec/XIR-LANGUAGE.md](spec/XIR-LANGUAGE.md) and [spec/XIR-QUICK-REFERENCE.md](spec/XIR-QUICK-REFERENCE.md) describe legacy XIR 0 syntax for migration and compatibility reference only.
+- New examples should use XIR 1 and identify another syntax version when showing legacy material.
+- Other locations should link to canonical specifications instead of copying their content.
 
 ## License
 
