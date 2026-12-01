@@ -1,6 +1,5 @@
-# Canonical IR Specification
+# Canonical stitching schema
 
-This page is placeholder target for historical references in lineage architecture notes.
+This historical URL is retained for existing links. The draft language-neutral endpoint and stitching schema now lives in [Language-neutral stitching schema](../../lineage-pipelines/generic/stitching-schema.md).
 
-Canonical IR specification content is being migrated and curated for publication in this site.
-
+The new page distinguishes the proposed typed-reference contract from the endpoint attributes currently emitted by the pipeline.

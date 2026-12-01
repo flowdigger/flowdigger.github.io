@@ -60,6 +60,11 @@ nav:
       - Build first lineage slice: how-to/build-first-lineage-slice.md
       - Validate lineage quality: how-to/validate-lineage-quality.md
       - Illustrative case story: case-stories/legacy-system-lineage-story.md
+  - Lineage Pipelines:
+      - Generic pipeline: lineage-pipelines/generic/index.md
+      - Language-neutral stitching schema: lineage-pipelines/generic/stitching-schema.md
+      - PL/SQL pipeline: lineage-pipelines/plsql/index.md
+      - Java pipeline: lineage-pipelines/java/index.md
   - Architecture:
       - Lineage architecture map: lineage/index.md
       - Decision overview: adr/index.md
@@ -76,13 +81,17 @@ nav:
       - "0011 Preserve provenance": adr/0011-preserve-provenance.md
       - "0012 Canonical knowledge vs projections": adr/0012-separate-canonical-knowledge-from-projections.md
       - "0013 Saxon-HE baseline": adr/0013-saxon-he-baseline.md
+      - "0014 Typed stitching references": adr/0014-typed-stitching-references.md
+      - "0015 Type-based Java object model": adr/0015-type-based-java-object-model.md
+      - "0016 Catalog-driven Java flow rules": adr/0016-catalog-driven-java-flow-rules.md
       - Historical decision records: adr/history.md
       - Reconstruction report: adr/reconstruction-report.md
       - ADR template: adr/template.md
   - Reference:
       - Glossary and acronyms: reference/glossary.md
       - Migration map: lineage/migration-map.md
-      - Canonical IR Specification (Draft): design/plsql-lineage-architecture-docs/02-canonical-ir-spec.md
+      - Canonical stitching schema (Draft): lineage-pipelines/generic/stitching-schema.md
+      - Legacy canonical IR URL: design/plsql-lineage-architecture-docs/02-canonical-ir-spec.md
       - XIR Foundation:
           - XIR 1 Specification (Draft): xir-starter-kit/spec/XIR-1-Specification.md
           - XIR Events 1 Specification (Draft): xir-starter-kit/spec/XIR-Events-1-Specification.md

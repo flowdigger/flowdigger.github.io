@@ -34,6 +34,10 @@ flowchart TD
     A8[0008 Evidence only, no inference] --> A10[0010 Models as evidence]
     A8 --> A11[0011 Provenance]
     A11 --> A12
+    A7 --> A14[0014 Typed stitching references]
+    A8 --> A15[0015 Type-based Java object model]
+    A9 --> A16[0016 Catalog-driven Java flow rules]
+    A14 --> A16
 ```
 
 ## Decisions
@@ -53,11 +57,14 @@ flowchart TD
 | [0011](0011-preserve-provenance.md) | Preserve provenance from source evidence to derived knowledge | Proposed |
 | [0012](0012-separate-canonical-knowledge-from-projections.md) | Separate canonical knowledge from consumer projections | Accepted |
 | [0013](0013-saxon-he-baseline.md) | Use Saxon-HE as baseline processor with an optional schema-aware path | Accepted |
+| [0014](0014-typed-stitching-references.md) | Identify stitchable endpoints with typed, system-scoped references | Proposed |
+| [0015](0015-type-based-java-object-model.md) | Use a type-based, field-sensitive, object-insensitive Java model | Proposed |
+| [0016](0016-catalog-driven-java-flow-rules.md) | Parameterize Java framework flow rules with a mergeable catalog | Proposed |
 
 ## Reading order
 
 - **New to Flowdigger:** 0008, 0010, 0007, 0012.
-- **Developers:** 0003, 0004, 0005, 0006, 0009.
+- **Developers:** 0003, 0004, 0005, 0006, 0009, 0014, 0015, 0016.
 - **Standards and interoperability:** 0001, 0002, 0011, 0013.
 
 ## Related
