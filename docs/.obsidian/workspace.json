@@ -190,6 +190,17 @@
   },
   "active": "b00f24982571d708",
   "lastOpenFiles": [
+    "adr/0016-catalog-driven-java-flow-rules.md",
+    "adr/0015-type-based-java-object-model.md",
+    "adr/0014-typed-stitching-references.md",
+    "lineage-pipelines/java/index.md",
+    "lineage-pipelines/java",
+    "lineage-pipelines/plsql/index.md",
+    "lineage-pipelines/generic/stitching-schema.md",
+    "lineage-pipelines/generic/index.md",
+    "lineage-pipelines/plsql",
+    "lineage-pipelines/generic",
+    "lineage-pipelines",
     "xir-starter-kit/spec/XIR-Events-1-Specification.md",
     "xir-starter-kit/spec/XIR-1-Specification.md",
     "learn/system-knowledge/transformation.md",
@@ -212,13 +223,6 @@
     "adr/history.md",
     "adr/0013-saxon-he-baseline.md",
     "adr/0012-separate-canonical-knowledge-from-projections.md",
-    "adr/0011-preserve-provenance.md",
-    "adr/0010-architecture-models-as-evidence.md",
-    "adr/0009-replaceable-source-adapters.md",
-    "adr/0008-derive-from-evidence-without-inference.md",
-    "adr/0007-explicit-pipeline-phases.md",
-    "adr/0006-knowledge-reconstruction-as-build.md",
-    "adr/0005-validate-at-transformation-boundaries.md",
     "adr"
   ]
 }

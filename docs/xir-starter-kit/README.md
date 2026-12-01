@@ -26,7 +26,6 @@ This package provides one canonical entry point for people and agents. Copy the 
 (customer id=123
   (name Jurgen)
   (roles [architect developer]))
-)
 ```
 
 ## Design boundary
@@ -37,7 +36,9 @@ XIR is a representation foundation. Observation, lineage, governance, architectu
 
 - [spec/XIR-1-Specification.md](spec/XIR-1-Specification.md) defines preferred XIR 1 syntax.
 - [spec/XIR-Events-1-Specification.md](spec/XIR-Events-1-Specification.md) defines its streaming event model.
-- [spec/XIR-LANGUAGE.md](spec/XIR-LANGUAGE.md) and [spec/XIR-QUICK-REFERENCE.md](spec/XIR-QUICK-REFERENCE.md) describe legacy XIR 0 syntax for migration and compatibility reference only.
+- [spec/XIR-LANGUAGE.md](spec/XIR-LANGUAGE.md) and
+  [spec/XIR-QUICK-REFERENCE.md](spec/XIR-QUICK-REFERENCE.md) describe legacy
+  XIR 0 syntax for migration and compatibility reference only.
 - New examples should use XIR 1 and identify another syntax version when showing legacy material.
 - Other locations should link to canonical specifications instead of copying their content.
 
