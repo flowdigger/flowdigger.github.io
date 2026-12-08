@@ -8,6 +8,8 @@ Version: 1.0 (merged MVP + reference spec)
 
 > **See also:** [XIR Positioning Note for W3C Communities](XIR_W3C_Positioning_Note.md) for broader context on XIR's role in the standards ecosystem.
 
+> **Status:** This document records an earlier XIR syntax and implementation design. It is not normative for XIR 1. Use the [current XIR 1 specification](xir-starter-kit/spec/XIR-1-Specification.md) and [XIR Events 1](xir-starter-kit/spec/XIR-Events-1-Specification.md) for current syntax and event semantics.
+
 ## 1. Purpose
 
 Define one implementation spec for XIR (eXtensible Intermediate Representation) in `gradle-xml-plugin` ecosystem.
@@ -717,4 +719,3 @@ This specification merges and supersedes:
 
 - `xml-sax-sexpr/gradle-xml-plugin-sexpr-mvp.md`
 - `xml-sax-sexpr/XIR-Reference-Implementation-Spec.md`
-
