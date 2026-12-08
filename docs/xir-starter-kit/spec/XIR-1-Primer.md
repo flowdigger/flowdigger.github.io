@@ -149,13 +149,25 @@ element header.
 XML:
 
 ```xml
-<html:div xmlns:html="http://www.w3.org/1999/xhtml" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"><html:p>Area</html:p><m:math><m:mi>x</m:mi></m:math><rdf:Description rdf:about="urn:example:area"/></html:div>
+<h:div xmlns:h="http://www.w3.org/1999/xhtml" 
+       xmlns:m="http://www.w3.org/1998/Math/MathML" 
+       xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+    <h:p>Area</h:p>
+    <m:math><m:mi>x</m:mi></m:math>
+    <rdf:Description rdf:about="urn:example:area"/>
+</h:div>
 ```
 
 XIR:
 
 ```xir
-(html:div xmlns:html=http://www.w3.org/1999/xhtml xmlns:m=http://www.w3.org/1998/Math/MathML xmlns:rdf=http://www.w3.org/1999/02/22-rdf-syntax-ns# (html:p Area)(m:math (m:mi x))(rdf:Description rdf:about=urn:example:area))
+(h:div xmlns:html=http://www.w3.org/1999/xhtml 
+       xmlns:m=http://www.w3.org/1998/Math/MathML 
+       xmlns:rdf=http://www.w3.org/1999/02/22-rdf-syntax-ns# 
+ (h:p Area)
+ (m:math (m:mi x))
+ (rdf:Description rdf:about=urn:example:area)
+)
 ```
 
 These contain names from XHTML, MathML and RDF namespaces. No formatting
