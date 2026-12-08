@@ -68,6 +68,18 @@ The plugin has Java observation and value-flow stylesheets, including `javaflow-
 - [Java value observation stylesheet](https://github.com/flowdigger/gradle-lineage-plugin/blob/main/pipeline/2.observe/src/main/xsl/java/java-values-extract.xsl)
 - [Java direct-flow stylesheet](https://github.com/flowdigger/gradle-lineage-plugin/blob/main/pipeline/3.direct-flow/src/main/xsl/java-values-direct-flow.xsl)
 
+Implementation status (open pull requests):
+
+| Milestone | Scope | Pull request |
+|---|---|---|
+| M1 | `systemId` and typed stitching references on SQL and Java flows | [gradle-lineage-plugin#10](https://github.com/flowdigger/gradle-lineage-plugin/pull/10) |
+| M2 | Flow catalogs: built-in, profile `catalogs`, components | [gradle-lineage-plugin#11](https://github.com/flowdigger/gradle-lineage-plugin/pull/11) |
+| M3 | Semantic observation: types, annotations, receivers, record/Lombok accessors | [gradle-lineage-plugin#12](https://github.com/flowdigger/gradle-lineage-plugin/pull/12) |
+| M4 + M6 | Catalog-driven derivation, DML analyzer, diagnostics | [gradle-lineage-plugin#13](https://github.com/flowdigger/gradle-lineage-plugin/pull/13) |
+| M5 | Class-hierarchy call resolution, `lineage-reachability.xml` closure | [gradle-lineage-plugin#14](https://github.com/flowdigger/gradle-lineage-plugin/pull/14) |
+| M7 | Example: Spring JDBC intake stitched to PL/SQL, golden reachability check | [example-lineage-plsql#40](https://github.com/flowdigger/example-lineage-plsql/pull/40) |
+| M8 | Vortex consumer configuration | internal |
+
 ## Related
 
 - [Generic lineage pipeline](../generic/index.md)
