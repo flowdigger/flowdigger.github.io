@@ -68,25 +68,26 @@ nav:
   - Architecture:
       - Lineage architecture map: lineage/index.md
       - Decision overview: adr/index.md
-      - "0001 Established standards": adr/0001-prefer-established-standards.md
-      - "0002 Common structural representation": adr/0002-common-structural-representation.md
-      - "0003 Functional transformations": adr/0003-functional-transformations.md
-      - "0004 Shared XSLT substrate": adr/0004-shared-xslt-substrate.md
-      - "0005 Validate at boundaries": adr/0005-validate-at-transformation-boundaries.md
-      - "0006 Reconstruction as build": adr/0006-knowledge-reconstruction-as-build.md
-      - "0007 Nine pipeline phases": adr/0007-explicit-pipeline-phases.md
-      - "0008 Evidence only, no inference": adr/0008-derive-from-evidence-without-inference.md
-      - "0009 Replaceable source adapters": adr/0009-replaceable-source-adapters.md
-      - "0010 Architecture models as evidence": adr/0010-architecture-models-as-evidence.md
-      - "0011 Preserve provenance": adr/0011-preserve-provenance.md
-      - "0012 Canonical knowledge vs projections": adr/0012-separate-canonical-knowledge-from-projections.md
-      - "0013 Saxon-HE baseline": adr/0013-saxon-he-baseline.md
-      - "0014 Typed stitching references": adr/0014-typed-stitching-references.md
-      - "0015 Type-based Java object model": adr/0015-type-based-java-object-model.md
-      - "0016 Catalog-driven Java flow rules": adr/0016-catalog-driven-java-flow-rules.md
-      - Historical decision records: adr/history.md
-      - Reconstruction report: adr/reconstruction-report.md
-      - ADR template: adr/template.md
+      - Architecture decision records:
+        - "0001 Established standards": adr/0001-prefer-established-standards.md
+        - "0002 Common structural representation": adr/0002-common-structural-representation.md
+        - "0003 Functional transformations": adr/0003-functional-transformations.md
+        - "0004 Shared XSLT substrate": adr/0004-shared-xslt-substrate.md
+        - "0005 Validate at boundaries": adr/0005-validate-at-transformation-boundaries.md
+        - "0006 Reconstruction as build": adr/0006-knowledge-reconstruction-as-build.md
+        - "0007 Nine pipeline phases": adr/0007-explicit-pipeline-phases.md
+        - "0008 Evidence only, no inference": adr/0008-derive-from-evidence-without-inference.md
+        - "0009 Replaceable source adapters": adr/0009-replaceable-source-adapters.md
+        - "0010 Architecture models as evidence": adr/0010-architecture-models-as-evidence.md
+        - "0011 Preserve provenance": adr/0011-preserve-provenance.md
+        - "0012 Canonical knowledge vs projections": adr/0012-separate-canonical-knowledge-from-projections.md
+        - "0013 Saxon-HE baseline": adr/0013-saxon-he-baseline.md
+        - "0014 Typed stitching references": adr/0014-typed-stitching-references.md
+        - "0015 Type-based Java object model": adr/0015-type-based-java-object-model.md
+        - "0016 Catalog-driven Java flow rules": adr/0016-catalog-driven-java-flow-rules.md
+        - Historical decision records: adr/history.md
+        - Reconstruction report: adr/reconstruction-report.md
+        - ADR template: adr/template.md
   - Reference:
       - Glossary and acronyms: reference/glossary.md
       - Migration map: lineage/migration-map.md
@@ -121,6 +122,8 @@ nav:
           - Noema and XIR: Noema_XIR_Whitepaper.md
           - GIR / Schematron / AI Semantics Draft: GIR_AI_Model_Draft.md
           - Flowdigger Deterministic Knowledge Derivation: flowdigger-deterministic-knowledge-derivation.md
+      - Archived papers:
+          - Flowdigger Deterministic Knowledge Derivation (2026-11-06): archived/flowdigger-deterministic-knowledge-derivation-20261106.md
       - Metadata lineage paper series:
           - Overview: xir-metadata-lineage-papers/README.md
           - 01 - XML in Age of AI: xir-metadata-lineage-papers/01-xir-xml-in-the-age-of-ai.md
