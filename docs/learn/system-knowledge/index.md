@@ -2,7 +2,7 @@
 
 Welcome from LinkedIn. This series connects the articles to Flowdigger's concepts, implementation and design decisions. Start with the [overview article](https://www.linkedin.com/pulse/from-data-lineage-system-knowledge-jurgen-hildebrand-kkpce/), then follow any topic below.
 
-Examples are under construction and not yet fully runnable. Pipeline capabilities vary by source; end-to-end provenance and PROV-O mapping are not implemented. See [implementation status](../../lineage/index.md#implementation-status).
+The [customer lineage example](../../how-to/build-first-lineage-slice.md) is runnable with pinned local artifacts. Pipeline capabilities vary by source; end-to-end provenance and PROV-O mapping are not implemented. See [implementation status](../../lineage/index.md#implementation-status).
 
 1. [Knowledge reconstruction](knowledge-reconstruction.md) — why documentation alone is not enough.
 2. [Technical evidence](technical-evidence.md) — reconstructing knowledge from artifacts.

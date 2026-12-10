@@ -2,14 +2,14 @@
 
 Flowdigger reconstructs system knowledge from technical evidence such as code, SQL, configuration and architecture models. Deterministic transformations turn that evidence into lineage and other views that teams can review.
 
-!!! warning "Examples are under construction"
-    The examples are not yet fully runnable. This site describes the approach and existing components; it does not yet provide a complete, verified end-to-end tutorial.
+!!! note "Example availability"
+    The customer lineage tutorial uses pinned 1.1.2 build artifacts until they are published. Source coverage and end-to-end provenance remain incomplete.
 
 The lineage pipeline has implemented phases, but coverage varies by source. End-to-end provenance and a PROV-O mapping are not implemented. See [implementation status](lineage/index.md#implementation-status).
 
 - [Start here](start-here/index.md) for value, maturity and reader paths.
 - [Learn from the LinkedIn series](learn/system-knowledge/index.md) or explore [core concepts](core-concepts/data-lineage-basics.md).
-- [Explore unfinished examples](how-to/build-first-lineage-slice.md) and [quality checks](how-to/validate-lineage-quality.md).
+- [Build a customer lineage slice](how-to/build-first-lineage-slice.md) and explore [quality checks](how-to/validate-lineage-quality.md).
 - [Understand the architecture](lineage/index.md) and its [decisions](adr/index.md).
 - [Find terms](reference/glossary.md), [community contact](community/index.md), and [research](flowdigger-deterministic-knowledge-derivation.md).
 

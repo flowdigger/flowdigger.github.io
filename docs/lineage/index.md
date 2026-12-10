@@ -38,7 +38,7 @@ The diagram above is a simplified view. The implementation uses nine phases; see
 - **Implemented:** the lineage plugin organizes processing into nine phases, including validation, merge, stitch and export. See [ADR-0007](../adr/0007-explicit-pipeline-phases.md) and [ADR-0012](../adr/0012-separate-canonical-knowledge-from-projections.md).
 - **Partial:** source coverage varies and provenance is carried through merge but is incomplete after stitch.
 - **Proposed:** end-to-end provenance. No PROV-O mapping is implemented. See [ADR-0011](../adr/0011-preserve-provenance.md).
-- **Under construction:** examples are not yet fully runnable; see [example guidance](../how-to/build-first-lineage-slice.md).
+- **Example:** follow the [customer lineage tutorial](../how-to/build-first-lineage-slice.md); 1.1.2 artifacts currently require a local bootstrap.
 
 ## Related
 

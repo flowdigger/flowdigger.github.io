@@ -1,7 +1,7 @@
 # Flowdigger: Deterministic Knowledge Derivation, Transformation Injection, and Continuous Architecture Reconciliation
 
 !!! note "Scope and maturity"
-    This paper provides the broad Flowdigger perspective. For current implementation and limitations, see the [architecture map](lineage/index.md#implementation-status). Examples are under construction; end-to-end provenance and PROV-O mapping are not implemented.
+    This paper provides the broad Flowdigger perspective. For current implementation and limitations, see the [architecture map](lineage/index.md#implementation-status) and [customer tutorial](how-to/build-first-lineage-slice.md). End-to-end provenance and PROV-O mapping are not implemented.
 
 ## Abstract
 

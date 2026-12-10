@@ -22,7 +22,7 @@ Keep one canonical result per pipeline run (stitched lineage in Flowdigger XML) 
 - Phase 6 writes `stitched-lineage.xml` and application artifacts; phase 7 validates them.
 - Phase 8 projects them with `stitched-to-graphml.xsl`, `stitched-to-rdf.xsl`, `stitched-to-json.xsl`, `app-to-graphml.xsl` and `app-to-rdf.xsl`.
 - Phase 9 packages the projections for distribution.
-- `example-lineage-plsql/4-knowledge-graph` loads lineage into Neo4j and emulates a subset of a catalog ingestion API. Integration with a commercial catalog is planned only.
+- `example-lineage-plsql/4-knowledge-graph` loads generated lineage into Neo4j and separately emulates a subset of a catalog ingestion API; the API does not expose the projection automatically. Integration with a commercial catalog is planned only.
 
 ## Consequences
 
