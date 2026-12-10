@@ -231,6 +231,8 @@ This flexibility is intentionally similar to XSLT, where transformation logic is
 
 ---
 
+<a id="evidence-interpretation"></a>
+
 # 9. Evidence, Interpretation, Knowledge
 
 Three concerns are explicitly separated.
@@ -293,6 +295,8 @@ gov:
 ```
 
 ---
+
+<a id="obs-model"></a>
 
 # 10. Observation and Alignment Flow
 
@@ -438,6 +442,8 @@ Service Candidates
 The graph becomes a semantic intermediate representation between current and target architectures.
 
 ---
+
+<a id="regulatory-projection"></a>
 
 # 16. Regulatory Lineage as a Projection
 

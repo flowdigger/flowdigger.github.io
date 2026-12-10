@@ -190,7 +190,10 @@
   },
   "active": "b00f24982571d708",
   "lastOpenFiles": [
+    "how-to/build-first-lineage-slice.md",
     "xir-starter-kit/spec/XIR-1-Primer.md",
+    "xir-starter-kit/spec/XIR-QUICK-REFERENCE.md",
+    "xir-starter-kit/spec/XIR-LANGUAGE.md",
     "lineage-pipelines/plsql/index.md",
     "lineage-pipelines/java/index.md",
     "lineage-pipelines/generic/stitching-schema.md",
@@ -220,9 +223,6 @@
     "community",
     "adr/template.md",
     "adr/reconstruction-report.md",
-    "adr/index.md",
-    "adr/history.md",
-    "adr/0013-saxon-he-baseline.md",
     "adr"
   ]
 }
